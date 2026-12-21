@@ -1,2 +1,2 @@
-# Bash_Scripts
-Bash Automation scripts to automate workflow
+# Automation
+Here I write my automation scripts and idea for offensive security
